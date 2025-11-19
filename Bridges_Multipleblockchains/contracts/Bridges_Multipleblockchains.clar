@@ -63,7 +63,6 @@
         validators: (list 10 principal)
     }
 )
-
 ;; Validators for cross-chain verification
 (define-map validators
     { validator: principal }
