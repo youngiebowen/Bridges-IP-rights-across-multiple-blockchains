@@ -371,7 +371,6 @@
         (ok new-threshold)
     )
 )
-
 ;; Deactivate chain
 (define-public (deactivate-chain (blockchain-id uint))
     (let (
