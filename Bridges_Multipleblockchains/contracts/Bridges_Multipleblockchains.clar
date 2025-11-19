@@ -27,7 +27,6 @@
         bridge-address: (string-ascii 100)
     }
 )
-
 ;; IP Rights Registry
 (define-map ip-rights
     { ip-id: (string-ascii 64) }
