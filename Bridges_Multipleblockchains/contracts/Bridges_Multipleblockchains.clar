@@ -252,7 +252,6 @@
         (ok local-ip-id)
     )
 )
-
 ;; Validator attests to a bridge transaction
 (define-public (attest-bridge
     (source-chain uint)
