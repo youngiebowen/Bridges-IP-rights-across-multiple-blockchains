@@ -284,7 +284,6 @@
         (ok true)
     )
 )
-
 ;; Finalize bridge after sufficient attestations
 (define-public (finalize-incoming-bridge
     (source-chain uint)
