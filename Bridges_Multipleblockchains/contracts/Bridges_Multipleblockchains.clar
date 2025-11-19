@@ -141,7 +141,6 @@
 )
 
 ;; Public functions
-
 ;; Register new IP rights
 (define-public (register-ip-rights 
     (ip-id (string-ascii 64))
