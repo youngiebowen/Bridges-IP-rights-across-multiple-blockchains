@@ -324,7 +324,6 @@
 )
 
 ;; Admin functions
-
 ;; Add supported blockchain
 (define-public (add-supported-chain
     (blockchain-id uint)
