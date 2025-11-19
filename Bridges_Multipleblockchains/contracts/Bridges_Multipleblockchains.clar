@@ -40,7 +40,6 @@
         metadata-uri: (string-ascii 256)
     }
 )
-
 ;; Bridge Records - tracks IP rights bridged to other chains
 (define-map bridge-records
     { ip-id: (string-ascii 64), target-chain: uint }
