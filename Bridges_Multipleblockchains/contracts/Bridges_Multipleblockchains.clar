@@ -174,7 +174,6 @@
         (ok ip-id)
     )
 )
-
 ;; Bridge IP rights to another chain
 (define-public (bridge-ip-to-chain
     (ip-id (string-ascii 64))
