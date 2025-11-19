@@ -82,7 +82,6 @@
         signature-hash: (buff 32)
     }
 )
-
 ;; Royalty distribution records
 (define-map royalty-claims
     { ip-id: (string-ascii 64), claimant: principal }
