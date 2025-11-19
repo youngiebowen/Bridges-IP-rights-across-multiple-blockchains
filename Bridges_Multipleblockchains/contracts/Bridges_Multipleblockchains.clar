@@ -216,7 +216,6 @@
         })
     )
 )
-
 ;; Receive and verify incoming IP from another chain
 (define-public (receive-bridged-ip
     (source-chain uint)
